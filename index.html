@@ -1,0 +1,36 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Casa com Assinatura: e-mails para aprovação</title><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Figtree,Arial,sans-serif;color:#1F1B24;background:#E4E3E8;height:100vh;height:100dvh;display:flex}
+nav{width:290px;flex:none;background:#fff;overflow:auto;padding:18px 12px}nav img{width:170px;display:block;margin:0 8px 6px}nav p{font-size:12px;color:#5d5666;margin:0 8px}
+h3{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:#5d5666;margin:18px 8px 6px}
+nav a{display:flex;gap:10px;align-items:baseline;padding:8px 10px;border-radius:14px 0 14px 0;text-decoration:none;color:#1F1B24;font-size:14px}nav a b{min-width:26px;color:#7D40C7}nav a:hover{background:#F6F6F6}nav a.on{background:#7D40C7;color:#fff}nav a.on b{color:#fff}
+main{flex:1;min-width:0;min-height:0;display:flex;flex-direction:column}
+.top{background:#7D40C7;color:#fff;padding:14px 22px}.top h1{font-size:20px;margin-bottom:6px}.chips{display:flex;flex-wrap:wrap;gap:6px;font-size:13px}.chips span{background:#fff;color:#1F1B24;border-radius:8px;padding:3px 9px}.chips b{color:#7D40C7}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#fff;padding:8px 22px}.bar button,.bar a{font:600 13px Figtree,Arial,sans-serif;border:0;border-radius:99px;padding:7px 14px;background:#F6F6F6;color:#1F1B24;cursor:pointer;text-decoration:none}.bar button.on{background:#1F1B24;color:#fff}.bar .sp{flex:1}
+.palco{flex:1;min-height:0;display:flex;justify-content:center;padding:14px}iframe{border:0;width:100%;max-width:760px;height:100%;background:#fff}iframe.cel{max-width:390px}iframe.doc{max-width:960px}
+.marca{font-size:11px;color:#8a8392;margin:22px 8px 0}
+@media(max-width:820px){body{flex-direction:column}nav{width:100%;display:flex;gap:6px;overflow-x:auto;padding:8px;flex:none}nav img,nav p,nav h3,.marca{display:none}nav a{white-space:nowrap;background:#F6F6F6}.top{padding:10px 14px}.bar{padding:6px 14px}.palco{padding:0}#vis{display:none}}
+</style><body>
+<nav><img src="https://conteudo.vanzolini.org.br/wp-content/uploads/2026/12/cca-email-logo-casa.jpg" alt="Casa com Assinatura"><p>E-mails para aprovação. Use as setas do teclado.</p><h3>Mecânica</h3><a href="#mecanica" data-k="mecanica"><b>RD</b><span>Automação no RD Station</span></a><h3>Base de certificação</h3><a href="#e1" data-k="e1"><b>1</b><span>Pré-estreia</span></a><a href="#e2" data-k="e2"><b>2</b><span>Estreia</span></a><h3>Inscritos no formulário</h3><a href="#e3" data-k="e3"><b>3</b><span>Websérie completa</span></a><a href="#e4" data-k="e4"><b>4</b><span>AQUA-HQE™</span></a><h3>Episódio novo (todos)</h3><a href="#e5a" data-k="e5a"><b>5A</b><span>Novo episódio · Modelo A</span></a><a href="#e5b" data-k="e5b"><b>5B</b><span>Novo episódio · Modelo B</span></a><div class="marca">Fundação Vanzolini · por Communitas</div></nav>
+<main><div class="top"><h1 id="t"></h1><div class="chips" id="c"></div></div>
+<div class="bar"><span id="vis"><button data-v="" class="on">Computador</button> <button data-v="cel">Celular</button></span><span class="sp"></span><button id="ant">← Anterior</button><button id="prox">Próximo →</button><a id="abrir" target="_blank">Abrir sozinho</a></div>
+<div class="palco"><iframe id="f" title="Prévia"></iframe></div></main>
+<script>
+const I=[{"k": "mecanica", "n": "RD", "nome": "Automação no RD Station", "arq": "mecanica.html", "chips": [], "assunto": "", "pre": ""}, {"k": "e1", "n": "1", "nome": "Pré-estreia", "arq": "email-1-pre-estreia.html", "chips": [["Para", "Base de certificação"], ["Quando", "11/01/2027, abertura da divulgação"]], "assunto": "O que existe por trás de uma construção sustentável?", "pre": "A websérie que visita empreendimentos certificados AQUA-HQE™ vem aí."}, {"k": "e2", "n": "2", "nome": "Estreia", "arq": "email-2-estreia.html", "chips": [["Para", "Base de certificação"], ["Quando", "17/02/2027, dia do lançamento"]], "assunto": "Estreia hoje: veja em primeira mão a Casa com Assinatura", "pre": "Você recebe antes: o episódio com a SKR estreia hoje no YouTube e no Spotify."}, {"k": "e3", "n": "3", "nome": "Websérie completa", "arq": "email-3-webserie-completa.html", "chips": [["Para", "Inscritos no formulário"], ["Quando", "Na inscrição (a partir de 17/02/2027)"]], "assunto": "Sua entrada na Casa com Assinatura", "pre": "Os episódios estão no YouTube e no Spotify. Acompanhe essa jornada com a gente."}, {"k": "e4", "n": "4", "nome": "AQUA-HQE™", "arq": "email-4-aqua-hqe.html", "chips": [["Para", "Inscritos no formulário"], ["Quando", "4 dias após o e-mail 3"]], "assunto": "[PRIMEIRO NOME], o que torna uma edificação sustentável?", "pre": "Conheça a certificação que avalia o desempenho ambiental de edifícios."}, {"k": "e5a", "n": "5A", "nome": "Novo episódio · Modelo A", "arq": "email-5a-novo-episodio-modelo-a.html", "chips": [["Para", "Base de certificação + inscritos"], ["Quando", "Episódios 2, 4 e 6: 03/03, 31/03 e 28/04"]], "assunto": "[PRIMEIRO NOME], tem episódio novo da Casa com Assinatura", "pre": "Dê o play e entre em mais um projeto certificado AQUA-HQE™."}, {"k": "e5b", "n": "5B", "nome": "Novo episódio · Modelo B", "arq": "email-5b-novo-episodio-modelo-b.html", "chips": [["Para", "Base de certificação + inscritos"], ["Quando", "Episódios 3 e 5: 17/03 e 14/04"]], "assunto": "Entre e sinta-se em casa: tem projeto novo para conhecer", "pre": "Um novo empreendimento certificado AQUA-HQE™ abre as portas."}];
+const $=s=>document.querySelector(s);let atual=0,vista='';
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function classe(){$('#f').className=I[atual].k==='mecanica'?'doc':vista}
+function ir(){
+  atual=Math.max(0,I.findIndex(i=>'#'+i.k===location.hash));const i=I[atual];
+  $('#t').textContent=i.k==='mecanica'?i.nome:'E-mail '+i.n+' · '+i.nome;
+  const ch=i.chips.concat(i.assunto?[['Assunto',i.assunto],['Prévia',i.pre]]:[['Status','Proposta para validar']]);
+  $('#c').innerHTML=ch.map(c=>'<span><b>'+c[0]+':</b> '+esc(c[1])+'</span>').join('');
+  $('#f').contentWindow.location.replace(i.arq);$('#abrir').href=i.arq;$('#vis').style.visibility=i.k==='mecanica'?'hidden':'';classe();
+  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.k===i.k));
+  const on=$('nav a.on');if(on)on.scrollIntoView({block:'nearest',inline:'nearest'});
+}
+const passo=d=>location.hash=I[(atual+d+I.length)%I.length].k;
+$('#ant').onclick=()=>passo(-1);$('#prox').onclick=()=>passo(1);
+document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{vista=b.dataset.v;document.querySelectorAll('[data-v]').forEach(x=>x.classList.toggle('on',x===b));classe()});
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')passo(1);if(e.key==='ArrowLeft')passo(-1)});
+addEventListener('hashchange',ir);ir();
+</script></body></html>
